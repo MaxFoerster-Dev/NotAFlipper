@@ -1,7 +1,6 @@
 # NotAFlipper
 
-![Status](https://img.shields.io/badge/status-building-blue)  
-
+![Status](https://img.shields.io/badge/status-building-blue)
 ---
 ##  Features
 
