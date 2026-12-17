@@ -1,6 +1,6 @@
 # NotAFlipper
 
-> **Status:** *Work in Progress (Currently working on the Schematic and PCB Layout)*  
+![Status](https://img.shields.io/badge/status-building-blue)  
 
 ---
 ##  Features
