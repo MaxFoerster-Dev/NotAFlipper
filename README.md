@@ -22,6 +22,8 @@ NotAFlipper/
 
 ---
 ## Disclaimer & Legal Notice
-
+---
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-darkblue.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+---
 This hardware project is created strictly for **educational purposes, electronics learning, and authorized security testing** on devices you own or have explicit permission to test.  
 Please ensure compliance with your local radio frequency regulations (e.g., BNetzA / CE limits in the EU) when using Sub-1GHz transceivers. The author assumes no responsibility for misuse.
